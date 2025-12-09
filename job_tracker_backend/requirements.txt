@@ -1,0 +1,16 @@
+Django
+djangorestframework
+djangorestframework-simplejwt
+django-cors-headers
+
+mysqlclient
+
+python-dotenv
+Pillow
+
+openai  # latest new OpenAI SDK
+
+# Optional but recommended:
+requests
+gunicorn   # if later deploying
+whitenoise   # static files handler

@@ -1,0 +1,50 @@
+[
+  {
+    "company": "IBM",
+    "position": "Machine Learning Engineer",
+    "location": "San Jose, CA",
+    "skills": ["ML", "Python", "Scikit-Learn", "Model Deployment"],
+    "keywords": ["artificial intelligence", "automation"],
+    "job_type": "Hybrid"
+  },
+  {
+    "company": "IBM",
+    "position": "Cloud Engineer",
+    "location": "Raleigh, NC",
+    "skills": ["IBM Cloud", "DevOps", "Docker", "Kubernetes"],
+    "keywords": ["infrastructure", "cloud"],
+    "job_type": "Full-Time"
+  },
+  {
+    "company": "IBM",
+    "position": "Consultant - Technology",
+    "location": "New York, NY",
+    "skills": ["Client Management", "Analytics", "Presentation"],
+    "keywords": ["consulting", "technology advisor"],
+    "job_type": "Hybrid"
+  },
+  {
+    "company": "IBM",
+    "position": "AI Ethics Specialist",
+    "location": "Boston, MA",
+    "skills": ["Policy Research", "AI Governance", "ML Fairness"],
+    "keywords": ["ethics", "responsible AI"],
+    "job_type": "Remote"
+  },
+  {
+    "company": "IBM",
+    "position": "Software Developer",
+    "location": "Chicago, IL",
+    "skills": ["Java", "API Development", "Cloud Integration"],
+    "keywords": ["full-stack", "backend"],
+    "job_type": "Full-Time"
+  },
+  {
+    "company": "IBM",
+    "position": "Cybersecurity Consultant",
+    "location": "Atlanta, GA",
+    "skills": ["Pen Testing", "SIEM", "Risk Management"],
+    "keywords": ["security", "compliance"],
+    "job_type": "Full-Time"
+  }
+]

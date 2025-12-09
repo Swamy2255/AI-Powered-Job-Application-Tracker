@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "company": "Glassdoor",
+    "position": "Backend Engineer (Java)",
+    "location": "Los Angeles, CA, USA",
+    "type": "Hybrid",
+    "posted_date": "2025-11-22",
+    "salary_range": "$130,000 - $160,000",
+    "experience_level": "Mid-level",
+    "skills": ["Java", "Spring Boot", "REST APIs", "MySQL"],
+    "keywords": ["backend", "java", "spring", "api"]
+  },
+  {
+    "id": 2,
+    "company": "Glassdoor",
+    "position": "Data Engineer",
+    "location": "Seattle, WA, USA",
+    "type": "Full-time",
+    "posted_date": "2025-11-21",
+    "salary_range": "$135,000 - $170,000",
+    "experience_level": "Senior",
+    "skills": ["Python", "Spark", "Airflow", "Data Pipelines", "AWS"],
+    "keywords": ["data engineer", "spark", "airflow", "etl"]
+  },
+  {
+    "id": 3,
+    "company": "Glassdoor",
+    "position": "UI/UX Designer",
+    "location": "Portland, OR, USA",
+    "type": "Remote",
+    "posted_date": "2025-11-19",
+    "salary_range": "$95,000 - $120,000",
+    "experience_level": "Mid-level",
+    "skills": ["Figma", "Wireframing", "Prototyping", "Design Systems"],
+    "keywords": ["uiux", "designer", "figma", "user experience"]
+  },
+  {
+    "id": 4,
+    "company": "Glassdoor",
+    "position": "Cloud Architect",
+    "location": "Houston, TX, USA",
+    "type": "Full-time",
+    "posted_date": "2025-11-18",
+    "salary_range": "$160,000 - $200,000",
+    "experience_level": "Senior",
+    "skills": ["AWS", "Azure", "GCP", "Microservices", "Security"],
+    "keywords": ["cloud architect", "aws", "azure", "microservices"]
+  },
+  {
+    "id": 5,
+    "company": "Glassdoor",
+    "position": "Junior Software Engineer",
+    "location": "Raleigh, NC, USA",
+    "type": "Full-time",
+    "posted_date": "2025-11-16",
+    "salary_range": "$85,000 - $105,000",
+    "experience_level": "Junior",
+    "skills": ["JavaScript", "React", "Git", "Unit Testing"],
+    "keywords": ["junior", "software engineer", "react", "javascript"]
+  },
+  {
+    "id": 6,
+    "company": "Glassdoor",
+    "position": "Security Engineer",
+    "location": "Washington, DC, USA",
+    "type": "Full-time",
+    "posted_date": "2025-11-20",
+    "salary_range": "$145,000 - $180,000",
+    "experience_level": "Senior",
+    "skills": ["Application Security", "OWASP", "Penetration Testing", "SIEM"],
+    "keywords": ["security engineer", "appsec", "owasp", "pentest"]
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "company": "LinkedIn",
+    "position": "Software Engineer",
+    "location": "San Francisco, CA, USA",
+    "type": "Full-time",
+    "posted_date": "2025-11-20",
+    "salary_range": "$130,000 - $160,000",
+    "experience_level": "Mid-level",
+    "skills": ["Python", "Django", "REST APIs", "PostgreSQL", "Git"],
+    "keywords": ["software engineer", "backend", "python", "django"]
+  },
+  {
+    "id": 2,
+    "company": "LinkedIn",
+    "position": "Data Scientist",
+    "location": "New York, NY, USA",
+    "type": "Full-time",
+    "posted_date": "2025-11-18",
+    "salary_range": "$140,000 - $175,000",
+    "experience_level": "Senior",
+    "skills": ["Machine Learning", "Python", "Pandas", "SQL", "Statistics"],
+    "keywords": ["data scientist", "ml", "python", "analytics"]
+  },
+  {
+    "id": 3,
+    "company": "LinkedIn",
+    "position": "Frontend Engineer",
+    "location": "Seattle, WA, USA",
+    "type": "Hybrid",
+    "posted_date": "2025-11-22",
+    "salary_range": "$125,000 - $150,000",
+    "experience_level": "Mid-level",
+    "skills": ["React", "JavaScript", "TypeScript", "HTML", "CSS"],
+    "keywords": ["frontend", "react", "web", "javascript"]
+  },
+  {
+    "id": 4,
+    "company": "LinkedIn",
+    "position": "DevOps Engineer",
+    "location": "Austin, TX, USA",
+    "type": "Full-time",
+    "posted_date": "2025-11-19",
+    "salary_range": "$135,000 - $165,000",
+    "experience_level": "Mid-level",
+    "skills": ["AWS", "Docker", "Kubernetes", "CI/CD", "Linux"],
+    "keywords": ["devops", "cloud", "aws", "kubernetes"]
+  },
+  {
+    "id": 5,
+    "company": "LinkedIn",
+    "position": "Product Manager",
+    "location": "Chicago, IL, USA",
+    "type": "Hybrid",
+    "posted_date": "2025-11-21",
+    "salary_range": "$145,000 - $180,000",
+    "experience_level": "Senior",
+    "skills": ["Agile", "Scrum", "Roadmapping", "Stakeholder Management"],
+    "keywords": ["product manager", "agile", "scrum", "roadmap"]
+  },
+  {
+    "id": 6,
+    "company": "LinkedIn",
+    "position": "QA Automation Engineer",
+    "location": "Denver, CO, USA",
+    "type": "Remote",
+    "posted_date": "2025-11-17",
+    "salary_range": "$110,000 - $135,000",
+    "experience_level": "Mid-level",
+    "skills": ["Selenium", "Python", "API Testing", "Jenkins"],
+    "keywords": ["qa", "automation", "testing", "selenium"]
+  }
+]

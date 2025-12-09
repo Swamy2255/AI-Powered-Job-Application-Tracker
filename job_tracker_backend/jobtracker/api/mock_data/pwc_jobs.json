@@ -1,0 +1,50 @@
+[
+  {
+    "company": "PwC",
+    "position": "Technology Consultant",
+    "location": "Chicago, IL",
+    "skills": ["Cloud", "Analytics", "Client Advisory"],
+    "keywords": ["consulting", "digital transformation"],
+    "job_type": "Hybrid"
+  },
+  {
+    "company": "PwC",
+    "position": "Data Scientist",
+    "location": "Los Angeles, CA",
+    "skills": ["ML", "Python", "Visualization"],
+    "keywords": ["AI", "modeling"],
+    "job_type": "Hybrid"
+  },
+  {
+    "company": "PwC",
+    "position": "Cybersecurity Analyst",
+    "location": "New York, NY",
+    "skills": ["Risk Management", "Threat Detection"],
+    "keywords": ["security", "governance"],
+    "job_type": "Full-Time"
+  },
+  {
+    "company": "PwC",
+    "position": "Risk Consultant",
+    "location": "Miami, FL",
+    "skills": ["Risk Analysis", "Compliance", "Audit"],
+    "keywords": ["regulatory", "controls"],
+    "job_type": "Remote"
+  },
+  {
+    "company": "PwC",
+    "position": "Cloud Engineer",
+    "location": "Seattle, WA",
+    "skills": ["Azure", "PowerShell", "DevOps"],
+    "keywords": ["infrastructure", "cloud"],
+    "job_type": "Full-Time"
+  },
+  {
+    "company": "PwC",
+    "position": "AI Strategy Consultant",
+    "location": "San Diego, CA",
+    "skills": ["AI Roadmaps", "LLM Knowledge", "Python"],
+    "keywords": ["artificial intelligence", "consulting"],
+    "job_type": "Hybrid"
+  }
+]

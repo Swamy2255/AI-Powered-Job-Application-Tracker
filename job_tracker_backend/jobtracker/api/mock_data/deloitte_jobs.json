@@ -1,0 +1,50 @@
+[
+  {
+    "company": "Deloitte",
+    "position": "AI Engineer",
+    "location": "New York, NY",
+    "skills": ["Deep Learning", "NLP", "Python"],
+    "keywords": ["consulting", "AI solutions"],
+    "job_type": "Full-Time"
+  },
+  {
+    "company": "Deloitte",
+    "position": "Technology Consultant",
+    "location": "Washington, DC",
+    "skills": ["Cloud", "IT Strategy"],
+    "keywords": ["digital consulting"],
+    "job_type": "Hybrid"
+  },
+  {
+    "company": "Deloitte",
+    "position": "Risk Analyst",
+    "location": "Chicago, IL",
+    "skills": ["Audit", "Governance", "Excel"],
+    "keywords": ["controls", "risk"],
+    "job_type": "Full-Time"
+  },
+  {
+    "company": "Deloitte",
+    "position": "Cloud Architect",
+    "location": "Phoenix, AZ",
+    "skills": ["AWS", "GCP", "DevOps"],
+    "keywords": ["infrastructure", "architecture"],
+    "job_type": "Remote"
+  },
+  {
+    "company": "Deloitte",
+    "position": "Machine Learning Consultant",
+    "location": "Atlanta, GA",
+    "skills": ["ML Models", "Python", "Data Pipelines"],
+    "keywords": ["AI consulting"],
+    "job_type": "Hybrid"
+  },
+  {
+    "company": "Deloitte",
+    "position": "Business Analyst",
+    "location": "Dallas, TX",
+    "skills": ["Communication", "Excel", "SQL"],
+    "keywords": ["operations", "analysis"],
+    "job_type": "Full-Time"
+  }
+]

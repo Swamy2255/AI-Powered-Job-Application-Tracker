@@ -1,0 +1,50 @@
+[
+  {
+    "company": "Meta",
+    "position": "Software Engineer",
+    "location": "Menlo Park, CA",
+    "skills": ["Hack", "React", "Distributed Systems"],
+    "keywords": ["backend", "full-stack"],
+    "job_type": "Hybrid"
+  },
+  {
+    "company": "Meta",
+    "position": "AR/VR Engineer",
+    "location": "Seattle, WA",
+    "skills": ["Unity", "C#", "3D Graphics"],
+    "keywords": ["VR", "AR", "XR"],
+    "job_type": "Full-Time"
+  },
+  {
+    "company": "Meta",
+    "position": "Data Scientist",
+    "location": "New York, NY",
+    "skills": ["Python", "Pandas", "Machine Learning"],
+    "keywords": ["analytics", "AI"],
+    "job_type": "Hybrid"
+  },
+  {
+    "company": "Meta",
+    "position": "Security Engineer",
+    "location": "Austin, TX",
+    "skills": ["Pentesting", "Threat Detection", "SOC"],
+    "keywords": ["security", "vulnerability management"],
+    "job_type": "Remote"
+  },
+  {
+    "company": "Meta",
+    "position": "Product Manager",
+    "location": "Boston, MA",
+    "skills": ["User Research", "Roadmapping", "Analytics"],
+    "keywords": ["meta products", "strategy"],
+    "job_type": "Hybrid"
+  },
+  {
+    "company": "Meta",
+    "position": "ML Research Engineer",
+    "location": "Menlo Park, CA",
+    "skills": ["Deep Learning", "PyTorch", "LLMs"],
+    "keywords": ["AI research", "transformers"],
+    "job_type": "Full-Time"
+  }
+]

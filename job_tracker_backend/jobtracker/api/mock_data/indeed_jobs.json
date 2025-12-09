@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "company": "Indeed",
+    "position": "Full Stack Developer",
+    "location": "Boston, MA, USA",
+    "type": "Full-time",
+    "posted_date": "2025-11-16",
+    "salary_range": "$120,000 - $150,000",
+    "experience_level": "Mid-level",
+    "skills": ["React", "Node.js", "Express", "MongoDB", "REST APIs"],
+    "keywords": ["full stack", "react", "node", "javascript"]
+  },
+  {
+    "id": 2,
+    "company": "Indeed",
+    "position": "Backend Engineer (Python)",
+    "location": "Dallas, TX, USA",
+    "type": "Remote",
+    "posted_date": "2025-11-20",
+    "salary_range": "$125,000 - $155,000",
+    "experience_level": "Mid-level",
+    "skills": ["Python", "Django", "DRF", "MySQL", "Redis"],
+    "keywords": ["backend", "python", "django", "rest"]
+  },
+  {
+    "id": 3,
+    "company": "Indeed",
+    "position": "Site Reliability Engineer",
+    "location": "San Jose, CA, USA",
+    "type": "Full-time",
+    "posted_date": "2025-11-23",
+    "salary_range": "$140,000 - $175,000",
+    "experience_level": "Senior",
+    "skills": ["Kubernetes", "AWS", "Prometheus", "Grafana", "Linux"],
+    "keywords": ["sre", "devops", "kubernetes", "aws"]
+  },
+  {
+    "id": 4,
+    "company": "Indeed",
+    "position": "Business Analyst",
+    "location": "Atlanta, GA, USA",
+    "type": "Hybrid",
+    "posted_date": "2025-11-19",
+    "salary_range": "$90,000 - $115,000",
+    "experience_level": "Mid-level",
+    "skills": ["SQL", "Excel", "Tableau", "Requirements Gathering"],
+    "keywords": ["business analyst", "sql", "reporting", "requirements"]
+  },
+  {
+    "id": 5,
+    "company": "Indeed",
+    "position": "Machine Learning Engineer",
+    "location": "Palo Alto, CA, USA",
+    "type": "Full-time",
+    "posted_date": "2025-11-18",
+    "salary_range": "$150,000 - $190,000",
+    "experience_level": "Senior",
+    "skills": ["Python", "TensorFlow", "PyTorch", "ML Pipelines"],
+    "keywords": ["ml engineer", "machine learning", "tensorflow", "pytorch"]
+  },
+  {
+    "id": 6,
+    "company": "Indeed",
+    "position": "Technical Support Engineer",
+    "location": "Phoenix, AZ, USA",
+    "type": "Full-time",
+    "posted_date": "2025-11-15",
+    "salary_range": "$70,000 - $90,000",
+    "experience_level": "Junior",
+    "skills": ["Customer Support", "Linux", "Basic SQL", "Troubleshooting"],
+    "keywords": ["support", "technical support", "helpdesk", "troubleshooting"]
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "company": "Amazon",
+    "position": "Backend Developer",
+    "location": "Seattle, WA",
+    "skills": ["Java", "Spring Boot", "AWS Lambda", "DynamoDB"],
+    "keywords": ["microservices", "backend", "cloud"],
+    "job_type": "Hybrid"
+  },
+  {
+    "company": "Amazon",
+    "position": "Data Engineer",
+    "location": "Arlington, VA",
+    "skills": ["Python", "Redshift", "Glue", "ETL"],
+    "keywords": ["data pipelines", "AWS", "big data"],
+    "job_type": "Full-Time"
+  },
+  {
+    "company": "Amazon",
+    "position": "SDE 1",
+    "location": "Austin, TX",
+    "skills": ["Java", "OOP", "DSA", "APIs"],
+    "keywords": ["entry level", "software engineer"],
+    "job_type": "Full-Time"
+  },
+  {
+    "company": "Amazon",
+    "position": "DevOps Engineer",
+    "location": "Chicago, IL",
+    "skills": ["Kubernetes", "Terraform", "CI/CD", "AWS"],
+    "keywords": ["infrastructure", "DevOps"],
+    "job_type": "Full-Time"
+  },
+  {
+    "company": "Amazon",
+    "position": "Security Analyst",
+    "location": "Seattle, WA",
+    "skills": ["SIEM", "Risk Assessment", "Threat Modeling"],
+    "keywords": ["cybersecurity", "cloud security"],
+    "job_type": "Remote"
+  },
+  {
+    "company": "Amazon",
+    "position": "Business Analyst",
+    "location": "Dallas, TX",
+    "skills": ["Excel", "SQL", "Tableau", "Forecasting"],
+    "keywords": ["analytics", "reporting", "KPIs"],
+    "job_type": "Hybrid"
+  }
+]

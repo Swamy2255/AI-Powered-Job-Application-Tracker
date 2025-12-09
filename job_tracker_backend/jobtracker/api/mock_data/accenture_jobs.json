@@ -1,0 +1,50 @@
+[
+  {
+    "company": "Accenture",
+    "position": "Software Engineering Analyst",
+    "location": "Houston, TX",
+    "skills": ["Java", "REST APIs", "Agile"],
+    "keywords": ["developer", "entry-level"],
+    "job_type": "Full-Time"
+  },
+  {
+    "company": "Accenture",
+    "position": "Cloud Consultant",
+    "location": "San Francisco, CA",
+    "skills": ["AWS", "Azure", "GCP", "Terraform"],
+    "keywords": ["cloud strategy", "architecture"],
+    "job_type": "Hybrid"
+  },
+  {
+    "company": "Accenture",
+    "position": "Data Analyst",
+    "location": "Denver, CO",
+    "skills": ["SQL", "Visualization", "Excel"],
+    "keywords": ["analytics", "KPIs"],
+    "job_type": "Full-Time"
+  },
+  {
+    "company": "Accenture",
+    "position": "AI Consultant",
+    "location": "New York, NY",
+    "skills": ["NLP", "ML", "Python"],
+    "keywords": ["AI strategy", "automation"],
+    "job_type": "Remote"
+  },
+  {
+    "company": "Accenture",
+    "position": "Security Consultant",
+    "location": "Chicago, IL",
+    "skills": ["Risk Assessment", "Compliance", "IAM"],
+    "keywords": ["cybersecurity", "cloud security"],
+    "job_type": "Full-Time"
+  },
+  {
+    "company": "Accenture",
+    "position": "Business Consultant",
+    "location": "Dallas, TX",
+    "skills": ["Stakeholder Management", "Process Improvement"],
+    "keywords": ["consulting", "operations"],
+    "job_type": "Hybrid"
+  }
+]

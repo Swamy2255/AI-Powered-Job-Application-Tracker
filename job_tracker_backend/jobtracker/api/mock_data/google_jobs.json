@@ -1,0 +1,50 @@
+[
+  {
+    "company": "Google",
+    "position": "Software Engineer",
+    "location": "Mountain View, CA",
+    "skills": ["Python", "C++", "Distributed Systems", "Linux"],
+    "keywords": ["backend", "scalable systems", "cloud"],
+    "job_type": "Full-Time"
+  },
+  {
+    "company": "Google",
+    "position": "Data Scientist",
+    "location": "New York, NY",
+    "skills": ["Machine Learning", "TensorFlow", "SQL", "Python"],
+    "keywords": ["ML models", "statistics", "data pipelines"],
+    "job_type": "Hybrid"
+  },
+  {
+    "company": "Google",
+    "position": "Product Manager",
+    "location": "Seattle, WA",
+    "skills": ["Agile", "Roadmapping", "Jira", "User Research"],
+    "keywords": ["product strategy", "stakeholder management"],
+    "job_type": "Full-Time"
+  },
+  {
+    "company": "Google",
+    "position": "Cloud Solutions Architect",
+    "location": "Austin, TX",
+    "skills": ["GCP", "Kubernetes", "Microservices", "DevOps"],
+    "keywords": ["cloud architecture", "GKE", "infrastructure"],
+    "job_type": "Remote"
+  },
+  {
+    "company": "Google",
+    "position": "UX Designer",
+    "location": "Los Angeles, CA",
+    "skills": ["Figma", "Wireframing", "User Testing", "Design Systems"],
+    "keywords": ["UI/UX", "prototyping", "accessibility"],
+    "job_type": "Hybrid"
+  },
+  {
+    "company": "Google",
+    "position": "AI Research Engineer",
+    "location": "Mountain View, CA",
+    "skills": ["Deep Learning", "Transformers", "JAX", "PyTorch"],
+    "keywords": ["LLMs", "research", "AI modeling"],
+    "job_type": "Full-Time"
+  }
+]
